@@ -180,7 +180,7 @@ Built **Prashna AI**, a cutting-edge Generative AI platform for automated assess
 ## 📜 Certifications
 
 - 🎓 **Machine Learning Specialization** — Coursera (Stanford University, Andrew Ng), 2025
-- 🎓 **Deep Learning Specialization** — Coursera (DeepLearning.AI, Andrew Ng), 2025
+- 🎓 **Deep Learning Specialization** — Coursera (DeepLearning.AI, Andrew Ng), 2026
 - 🐍 **Python For Data Science and Machine Learning** — Meta Brains, Udemy, 2025
 - 🤖 **Building RAG Agents with LLMs** — NVIDIA Deep Learning Institute, 2025
 
