@@ -14,7 +14,7 @@
 
 I'm a **Full Stack Developer** and **AI/ML Enthusiast** currently pursuing **Electrical and Electronics Engineering** at **ABV-Indian Institute of Information Technology and Management, Gwalior**.
 
-I'm passionate about building scalable web applications, exploring generative AI, and solving complex algorithmic problems. I love turning ideas into reality through code and constantly pushing the boundaries of what's possible with technology.
+I'm passionate about building scalable web applications, exploring generative AI, and solving complex algorithmic problems. I love turning ideas into reality through code and constantly pushing the boundaries of technology.
 
 ---
 
@@ -105,12 +105,12 @@ I'm passionate about building scalable web applications, exploring generative AI
 
 Developed and scaled **RankPrompt**, a sophisticated SaaS platform for AI-driven content creation and AEO analysis:
 
-- 💳 **Stripe Payment Gateway**: Engineered a complete billing system using Stripe, enabling subscription plans (Starter, Pro, Agency), credit top-ups, and automated invoicing. Implemented secure webhooks to manage user credits and subscription statuses, and integrated Stripe's customer portal for billing management.
-- ⚙️ **N8N Workflow Automation**: Designed and deployed complex N8N workflows to automate backend processes, including user onboarding, credit allocation, and report generation, reducing manual intervention by over **80%**.
-- 🚀 **API & Backend Development**: Built and documented over **25+ REST APIs** using Node.js and Express.js to support features like user authentication, scheduled reporting, prompt management, and AI content generation.
-- 🖥️ **Frontend & UI/UX**: Developed **15+ pages** and reusable components in React.js, including a dynamic pricing page, a user profile dashboard with credit logs, and a responsive report generation interface. Ensured a seamless user experience across all devices.
+- 💳 **Stripe Payment Gateway**: Engineered a complete billing system using Stripe, enabling subscription plans (Starter, Pro, Agency), credit top-ups, and automated invoicing. Implemented secure webhook handling and robust payment status synchronization, ensuring transaction reliability and reducing billing errors by **95%**.
+- ⚙️ **N8N Workflow Automation**: Designed and deployed complex N8N workflows to automate backend processes, including user onboarding, credit allocation, and report generation, reducing manual effort by **70%**.
+- 🚀 **API & Backend Development**: Built and documented over **25+ REST APIs** using Node.js and Express.js to support features like user authentication, scheduled reporting, prompt management, and analytics dashboards.
+- 🖥️ **Frontend & UI/UX**: Developed **15+ pages** and reusable components in React.js, including a dynamic pricing page, a user profile dashboard with credit logs, and a responsive report generation interface.
 - 🗃️ **Database Management with MongoDB**: Leveraged MongoDB database management, designing schemas for users, subscriptions, prompts, and credit logs. 
-- 🤖 **OpenAI Integration**: Integrated multiple OpenAI models (e.g., GPT-4) to power the core content generation features, allowing users to create high-quality articles, social media posts, and other marketing copy.
+- 🤖 **OpenAI Integration**: Integrated multiple OpenAI models (e.g., GPT-4) to power the core content generation features, allowing users to create high-quality articles, social media posts, and SEO-friendly content.
 
 ### Full Stack Developer Intern @ Neural Network Labs
 **January 2025 - April 2025 | Remote**
@@ -133,15 +133,15 @@ Built **Prashna AI**, a cutting-edge Generative AI platform for automated assess
 
 ### 🤖 Document-Based RAG System
 **Tech:** FastAPI, ChromaDB, Cohere, Google Gemini, React, TailwindCSS  
-- Built a Retrieval-Augmented Generation system improving query accuracy by **40%** through semantic search. Integrated ChromaDB and Cohere embeddings for efficient vector retrieval across **10k+ document chunks**, leveraging Google Gemini 2.0 Flash for contextual responses with session-based conversation tracking.
+- Built a Retrieval-Augmented Generation system improving query accuracy by **40%** through semantic search. Integrated ChromaDB and Cohere embeddings for efficient vector retrieval across **10k+ documents**.
 
 ### 🩺 PCOS Detection System
 **Tech:** Python, TensorFlow, Keras, VGG16, NASNet-Mobile, Grad-CAM  
-- Developed a deep learning pipeline to detect Polycystic Ovary Syndrome from ultrasound scans using CNNs and transfer learning, achieving **93.8% accuracy**. Applied Grad-CAM for model explainability and robust data augmentation for clinical reliability.
+- Developed a deep learning pipeline to detect Polycystic Ovary Syndrome from ultrasound scans using CNNs and transfer learning, achieving **93.8% accuracy**. Applied Grad-CAM for model explainability.
 
 ### 🚖 Dynamic Pricing with Reinforcement Learning
 **Tech:** Python, PyTorch, NumPy, Pandas, Scikit-learn  
-- Developed a TD3-based reinforcement learning agent to optimize dynamic pricing for a ride-hailing service. The agent learned to maximize revenue by **+6.35%** over static pricing while maintaining **96%** of ride volume. Engineered a multi-objective reward function and a realistic demand elasticity model to achieve a **150% increase** in completed rides compared to a baseline RL agent.
+- Developed a TD3-based reinforcement learning agent to optimize dynamic pricing for a ride-hailing service. The agent learned to maximize revenue by **+6.35%** over static pricing while maintaining user satisfaction.
 
 ### 🎫 AetherDesk - AI-Powered Ticketing Platform
 **Tech:** TypeScript, Next.js, LangChain, Gemini, Prisma, Material UI  
@@ -149,11 +149,11 @@ Built **Prashna AI**, a cutting-edge Generative AI platform for automated assess
 
 ### 📝 Blogger - Full Stack Blogging Platform
 **Tech:** TypeScript, PostgreSQL, Cloudflare Workers, React.js, TailwindCSS, Prisma Accelerate  
-- Built a comprehensive blogging platform with rich-text editing, authentication, post interaction, and likes. Achieved **40% faster data access** via Prisma Accelerate, deployed backend using Cloudflare Workers, and published core features as an NPM package. Designed backend to scale for **10,000+ blog posts**.
+- Built a comprehensive blogging platform with rich-text editing, authentication, post interaction, and likes. Achieved **40% faster data access** via Prisma Accelerate, deployed backend using Cloudflare Workers.
 
 ### 📈 HFT Exchange Simulator
 **Tech:** Go, Redis, TypeScript, TailwindCSS, WebSockets, React.js, PostgreSQL  
-- Developed a high-frequency trading exchange simulator with Go-based backend for low-latency matching engine, leveraging goroutines, channels, and Redis for concurrent order handling. Achieved **sub-millisecond trade execution** with real-time market visualization through WebSocket streams.
+- Developed a high-frequency trading exchange simulator with Go-based backend for low-latency matching engine, leveraging goroutines, channels, and Redis for concurrent order handling. Achieved **sub-10ms order matching** in stress tests.
 
 ### 💬 FlashChat
 **Tech:** Flutter, Dart, Firebase Authentication, Firestore, Storage  
@@ -170,8 +170,9 @@ Built **Prashna AI**, a cutting-edge Generative AI platform for automated assess
 - 🥉 **3rd Place** @ WJPS-4 and JPC-2 competitive programming contests (AASF)
 - 🥉 **3rd Place** in Group Discussion Event (AASF Forum)
 - 🎖️ **Graphs Camp Certificate** by AlgoUniversity - Top 1000 out of 40,000 participants
-- ⭐ **4 Star @ CodeChef** | **Pupil @ CodeForces**
+- ⭐ **4 Star @ CodeChef** | **Pupil @ CodeForces** | **Knight @ LeetCode**
 - 💯 **500+ Questions Solved** on LeetCode and GeeksforGeeks
+- 🏆 **Winner** @ HackByte 4.0, IIITDM Jabalpur — SuperPlane Track and Vultr Track
 - 💎 **Diamond League** on Google Cloud Skills Boost
 
 ---
@@ -179,6 +180,7 @@ Built **Prashna AI**, a cutting-edge Generative AI platform for automated assess
 ## 📜 Certifications
 
 - 🎓 **Machine Learning Specialization** — Coursera (Stanford University, Andrew Ng), 2025
+- 🎓 **Deep Learning Specialization** — Coursera (DeepLearning.AI, Andrew Ng), 2025
 - 🐍 **Python For Data Science and Machine Learning** — Meta Brains, Udemy, 2025
 - 🤖 **Building RAG Agents with LLMs** — NVIDIA Deep Learning Institute, 2025
 
@@ -186,7 +188,7 @@ Built **Prashna AI**, a cutting-edge Generative AI platform for automated assess
 
 
 ### 📊 GitHub Stats
-<p align="center">&nbsp;<img src="https://github-readme-stats-test-mu.vercel.app/api?username=Aniket21628&theme=tokyonight&count_private=true&border_radius=6&show_icons=true&locale=en&cache_seconds=7200&hide_border=true" alt="Aniket21628" /></p>
+<p align="center">&nbsp;<img src="https://github-readme-stats-test-mu.vercel.app/api?username=Aniket21628&theme=tokyonight&count_private=true&border_radius=6&show_icons=true&locale=en&cache_seconds=0" alt="Aniket21628" /></p>
 
 
 <!-- <p align="center">
