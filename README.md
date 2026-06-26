@@ -100,7 +100,7 @@ I'm passionate about building scalable web applications, exploring generative AI
 
 ## 💼 Experience
 
-### Freelance Full Stack Developer @ RankPrompt
+### Freelance Full Stack Developer @ Davnoot Digital
 **November 2025 - December 2025 | Remote**
 
 Developed and scaled **RankPrompt**, a sophisticated SaaS platform for AI-driven content creation and AEO analysis:
