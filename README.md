@@ -60,10 +60,8 @@ I'm passionate about building scalable web applications, exploring generative AI
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white"/>
   <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/ChromaDB-5B2D8B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Cohere-000000?style=for-the-badge"/>
 </p>
 
@@ -77,6 +75,7 @@ I'm passionate about building scalable web applications, exploring generative AI
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ChromaDB-5B2D8B?style=for-the-badge"/>
 </p>
 
 ---
@@ -99,6 +98,17 @@ I'm passionate about building scalable web applications, exploring generative AI
 ---
 
 ## 💼 Experience
+
+
+### Summer Intern @ Concierto by Trianz
+**May 2026 - July 2026 | Hyderabad, India**
+
+Worked on enterprise AI infrastructure and cloud migration products, focusing on LLM integration, agentic-system security, and cloud cost automation:
+
+- 🧠 Provider-Agnostic LLM Gateway: Architected a reusable LLM gateway packaged as a Python wheel using Abstract Factory patterns, enabling zero-code switching between AWS Bedrock Claude Sonnet and Gemma 4 via vLLM.
+- ⚡ Model Benchmarking & Internal Agent Integration: Benchmarked models for tool-calling correctness and latency through a FastAPI gateway and integrated OpenCode as an internal coding agent to reduce organizational dependency on Cursor and Claude licenses.
+- 🔐 Agentic AI Guardrails: Developed and deployed an 18-rule guardrail Python wheel securing all four layers of the agentic architecture — input, LLM, tool-call, and output — for cross-functional teams including Maximize and Modernize.
+- ☁️ Oracle Cloud Migration: Expanded the enterprise Migrate product to support Oracle Cloud Infrastructure (OCI) by designing the database schema and implementing an OCI API-based price fetcher for automated TCO report calculations.
 
 ### Freelance Full Stack Developer @ Davnoot Digital
 **November 2025 - December 2025 | Remote**
@@ -143,9 +153,9 @@ Built **Prashna AI**, a cutting-edge Generative AI platform for automated assess
 **Tech:** Python, PyTorch, NumPy, Pandas, Scikit-learn  
 - Developed a TD3-based reinforcement learning agent to optimize dynamic pricing for a ride-hailing service. The agent learned to maximize revenue by **+6.35%** over static pricing while maintaining user satisfaction.
 
-### 🎫 AetherDesk - AI-Powered Ticketing Platform
-**Tech:** TypeScript, Next.js, LangChain, Gemini, Prisma, Material UI  
-- Launched a real-time ticketing system with AI assistant using LangChain + Gemini Pro for contextual query resolution. Admin dashboard with LLM-based summarization reduced triage time by **70%**.
+### 🎤 AI Interview Agent
+**Tech:** FastAPI, Next.js, LangGraph, Gemini, Socket.io, Web Speech API
+- Built a real-time AI interview platform with voice and text interaction, featuring adaptive questioning, resume-based claim verification, and persona-driven interview evaluation.
 
 ### 📝 Blogger - Full Stack Blogging Platform
 **Tech:** TypeScript, PostgreSQL, Cloudflare Workers, React.js, TailwindCSS, Prisma Accelerate  
@@ -166,13 +176,13 @@ Built **Prashna AI**, a cutting-edge Generative AI platform for automated assess
 ---
 
 ## 🏆 Achievements
-
+- 🎓 **Amazon ML Summer School 2026** — Top 3,000 out of 134,000+ applicants
+- 🏆 **Winner** @ HackByte 4.0, IIITDM Jabalpur — SuperPlane Track and Vultr Track
+- ⭐ **4 Star @ CodeChef** | **Pupil @ CodeForces** | **Knight @ LeetCode**
 - 🥉 **3rd Place** @ WJPS-4 and JPC-2 competitive programming contests (AASF)
 - 🥉 **3rd Place** in Group Discussion Event (AASF Forum)
 - 🎖️ **Graphs Camp Certificate** by AlgoUniversity - Top 1000 out of 40,000 participants
-- ⭐ **4 Star @ CodeChef** | **Pupil @ CodeForces** | **Knight @ LeetCode**
 - 💯 **500+ Questions Solved** on LeetCode and GeeksforGeeks
-- 🏆 **Winner** @ HackByte 4.0, IIITDM Jabalpur — SuperPlane Track and Vultr Track
 - 💎 **Diamond League** on Google Cloud Skills Boost
 
 ---
